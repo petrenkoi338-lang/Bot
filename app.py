@@ -5,7 +5,8 @@ from datetime import datetime
 from flask import Flask
 import os
 
-TOKEN = "9161407120:AAGM6j99fOFcFIWtXx9pCwxiSScOLMII6LY"
+TOKEN = "9161407120:AAECym6OWmCwi20rKDF_FRrcxRu5nxwgHkU"
+
 ADMIN_ID = 0
 
 bot = telebot.TeleBot(TOKEN)
